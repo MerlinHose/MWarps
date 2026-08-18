@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="MWarps">
+    <output-path>$PROJECT_DIR$/../server/26.2/plugins</output-path>
+    <root id="archive" name="MWarps.jar">
+      <element id="module-output" name="MWarps.main" />
+      <element id="module-source" name="MWarps.main" />
+    </root>
+  </artifact>
+</component>

@@ -1,0 +1,104 @@
+name: MWarps
+description: $description
+prefix: MWarps
+version: '${version}'
+
+main: de.merlinhose.mwarps.MWarps
+api-version: '26.2'
+load: POSTWORLD
+
+authors: [ MerlinHose ]
+website: https://github.com/MerlinHose/Minecraft
+
+commands:
+  warp:
+    description: Teleportiert zu einem Warp
+    usage: /warp <name> [player]
+
+  setwarp:
+    description: Erstellt oder aktualisiert einen Warp
+    usage: /setwarp <name>
+
+  delwarp:
+    description: Löscht einen Warp
+    usage: /delwarp <name>
+
+  warps:
+    description: Öffnet die Warp-Übersicht
+    usage: /warps
+
+permissions:
+  mwarps.warp:
+    description: Erlaubt /warp
+    default: true
+
+  mwarps.list:
+    description: Erlaubt /warps
+    default: true
+
+  mwarps.warp.others:
+    description: Erlaubt das Teleportieren anderer Spieler
+    default: op
+
+  mwarps.bypass.delay:
+    description: Überspringt den Teleport-Delay
+    default: op
+
+  mwarps.bypass.cooldown:
+    description: Überspringt den Teleport-Cooldown
+    default: op
+
+  mwarps.bypass:
+    description: Alle MWarps Bypass-Rechte
+    default: op
+    children:
+      mwarps.bypass.delay: true
+      mwarps.bypass.cooldown: true
+
+  mwarps.admin.setwarp:
+    description: Erlaubt /setwarp
+    default: op
+
+  mwarps.admin.delwarp:
+    description: Erlaubt /delwarp
+    default: op
+
+  mwarps.admin.reload:
+    description: Erlaubt /warp reload
+    default: op
+
+  mwarps.admin.info:
+    description: Erlaubt /warp info
+    default: op
+
+  mwarps.admin.edit:
+    description: Erlaubt /warp edit
+    default: op
+
+  mwarps.admin.rename:
+    description: Erlaubt /warp rename
+    default: op
+
+  mwarps.admin.move:
+    description: Erlaubt /warp move
+    default: op
+
+  mwarps.admin.viewhidden:
+    description: Erlaubt das Anzeigen versteckter Warps
+    default: op
+
+  mwarps.admin:
+    description: Alle administrativen MWarps-Rechte
+    default: op
+    children:
+      mwarps.warp.others: true
+      mwarps.admin.setwarp: true
+      mwarps.admin.delwarp: true
+      mwarps.admin.reload: true
+      mwarps.admin.info: true
+      mwarps.admin.edit: true
+      mwarps.admin.rename: true
+      mwarps.admin.move: true
+      mwarps.admin.viewhidden: true
+      mwarps.bypass.delay: true
+      mwarps.bypass.cooldown: true

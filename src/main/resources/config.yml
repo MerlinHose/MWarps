@@ -1,0 +1,90 @@
+teleport:
+  delay-seconds: 3
+  cooldown-seconds: 10
+  cancel-on-move: true
+  cancel-on-damage: true
+
+  effects:
+    sounds:
+      enabled: true
+
+      start:
+        sound: "minecraft:block.note_block.pling"
+        volume: 1.0
+        pitch: 1.0
+
+      countdown:
+        sound: "minecraft:block.note_block.hat"
+        volume: 1.0
+        pitch: 1.2
+
+      success:
+        sound: "minecraft:entity.enderman.teleport"
+        volume: 1.0
+        pitch: 1.0
+
+    particles:
+      enabled: true
+
+      start:
+        particle: PORTAL
+        count: 40
+        offset-x: 0.5
+        offset-y: 1.0
+        offset-z: 0.5
+        extra: 0.05
+
+      success:
+        particle: END_ROD
+        count: 30
+        offset-x: 0.5
+        offset-y: 1.0
+        offset-z: 0.5
+        extra: 0.05
+
+gui:
+  title: "<dark_gray>Warps <gray>({page}/{pages})"
+  rows: 6
+
+  warp-slots:
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+
+  previous:
+    slot: 45
+    material: ARROW
+    name: "<yellow>Vorherige Seite"
+
+  close:
+    slot: 49
+    material: BARRIER
+    name: "<red>Schließen"
+
+  next:
+    slot: 53
+    material: ARROW
+    name: "<yellow>Nächste Seite"
+
+  filler:
+    enabled: true
+    material: GRAY_STAINED_GLASS_PANE
+    name: " "
